@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>mostai ai — مولد سكربتات Delta</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <h1>mostai ai</h1>
+        <span class="tag">Delta Script Generator</span>
+      </div>
+      <div class="model-controls">
+        <select id="modelSelect" dir="ltr"></select>
+        <button id="loadBtn">تحميل الموديل</button>
+      </div>
+    </header>
+
+    <div id="status" class="status">
+      لم يتم تحميل أي موديل بعد. اختر موديل واضغط "تحميل الموديل".
+    </div>
+
+    <main id="chat" class="chat"></main>
+
+    <form id="composer" class="composer">
+      <textarea
+        id="input"
+        rows="2"
+        placeholder="اوصف السكربت يلي بدك ياه... مثلاً: سكربت سبيد وجمب للعبة معينة"
+        dir="auto"
+      ></textarea>
+      <button type="submit" id="sendBtn" disabled>إرسال</button>
+    </form>
+
+    <div class="footer-note">
+      يشتغل بالكامل داخل المتصفح (WebGPU) — ما في أي API خارجي ولا سيرفر.
+      أول تحميل للموديل بياخد وقت وبينزل كم مئة ميجا، بعدها بيضل محفوظ بالمتصفح.
+    </div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
